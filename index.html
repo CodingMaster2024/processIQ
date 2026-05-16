@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProcessIQ</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    color:#222;
+}
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1556740749-887f6717d7e4?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero{
+    animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:800px;
+    margin:auto;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:15px 35px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:12px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#555;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.4s;
+    animation:slideUp 1s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+.solution{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.solution img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.solution-text h2{
+    color:#2563eb;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.solution-text p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.features{
+    background:#eef4ff;
+}
+
+.cta{
+    background:
+    linear-gradient(135deg,#2563eb,#4f46e5);
+    color:white;
+    text-align:center;
+    border-radius:25px;
+    padding:70px 30px;
+}
+
+.cta h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:60px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:900px){
+
+.solution{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>ProcessIQ</h1>
+
+<p>
+AI-powered WhatsApp enquiry management platform designed for small service businesses.
+Automate replies, pricing, follow-ups, and lead tracking — all in one smart system.
+</p>
+
+<a href="#contact" class="btn">Book a Demo</a>
+
+</div>
+
+</header>
+
+<section>
+
+<div class="section-title">
+<h2>The Problem</h2>
+<p>Small businesses lose customers because enquiry management is still manual.</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop">
+
+<h3>Missed Customer Enquiries</h3>
+
+<p>
+Business owners often miss calls and WhatsApp messages during busy work hours,
+leading to lost customers and reduced revenue opportunities.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop">
+
+<h3>Slow Response Time</h3>
+
+<p>
+Manual handling causes delayed replies and inconsistent communication,
+making businesses appear unprofessional to customers.
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+
+<h3>Poor Lead Tracking</h3>
+
+<p>
+Without a proper system, businesses struggle to track enquiries,
+follow-ups, pricing estimates, and customer details efficiently.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="solution">
+
+<img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1400&auto=format&fit=crop">
+
+<div class="solution-text">
+
+<h2>Our Solution</h2>
+
+<p>
+ProcessIQ is a WhatsApp-first AI platform that helps service businesses automate
+customer communication and enquiry management.
+</p>
+
+<p>
+The system instantly replies to customers, generates pricing estimates,
+tracks leads, and reminds businesses about follow-ups — improving efficiency and customer satisfaction.
+</p>
+
+<a href="#features" class="btn">Explore Features</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="features" id="features">
+
+<div class="section-title">
+<h2>Key Features</h2>
+<p>Everything businesses need to manage enquiries smarter.</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>AI Auto Replies</h3>
+<p>Respond instantly to customer messages on WhatsApp.</p>
+</div>
+
+<div class="card">
+<h3>Instant Pricing</h3>
+<p>Generate fast and consistent service estimates automatically.</p>
+</div>
+
+<div class="card">
+<h3>Lead Tracking Dashboard</h3>
+<p>Track customer enquiries and follow-ups in one place.</p>
+</div>
+
+<div class="card">
+<h3>Follow-up Reminders</h3>
+<p>Never forget important customer conversations again.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="section-title">
+<h2>Benefits</h2>
+<p>Why small businesses will love ProcessIQ.</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Save Time</h3>
+<p>Reduce manual communication and repetitive work.</p>
+</div>
+
+<div class="card">
+<h3>Increase Bookings</h3>
+<p>Faster responses improve conversion rates and customer trust.</p>
+</div>
+
+<div class="card">
+<h3>Professional Experience</h3>
+<p>Create a reliable and organized customer experience.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="cta" id="contact">
+
+<h2>Grow Smarter with ProcessIQ</h2>
+
+<p>
+Transform the way your business handles customer enquiries.
+Automate communication, improve response time, and never miss a lead again.
+</p>
+
+<a href="#" class="btn">Get Started Today</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>ProcessIQ © 2026</h3>
+
+<p>
+AI-powered enquiry management for small service businesses.
+</p>
+
+<br>
+
+<p style="font-size:16px; font-weight:600;">
+S.Thananjai - CEO | Syed Noushad.M - CMO, CFO
+</p>
+
+<p style="font-size:13px; color:gray; margin-top:8px;">
+B.S.Abdur Rahman Crescent IST
+</p>
+
+</footer>
+
+</body>
+</html>
